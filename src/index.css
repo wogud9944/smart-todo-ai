@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* src/index.css 또는 App 전역 CSS 파일 */
+
+.rbc-calendar {
+  background-color: white;
+}
+
+.rbc-event {
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.875rem;
+}
